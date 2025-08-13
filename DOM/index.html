@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica de Manipulación del DOM</title>
+    <style>
+        .container {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+        .destacado {
+            background-color: yellow;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .oculto {
+            display: none;
+        }
+        .nuevo-color {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="contenedor-principal" class="container">
+        <h1 id="titulo-principal">Manipulación del DOM</h1>
+        <p id="parrafo-info">Este es un párrafo inicial sobre el DOM.</p>
+
+        <div class="seccion">
+            <p class="texto-dinamico">Texto original 1</p>
+            <p class="texto-dinamico">Texto original 2</p>
+            <button id="btn-accion">Cambiar Contenido</button>
+        </div>
+
+        <img id="imagen-cambio" src="hola.jpeg" alt="Imagen de ejemplo">
+
+        <p>Este es un enlace a un sitio web externo:</p>
+        <a id="enlace-externo" href="https://www.google.com" target="_blank">Ir a Google</a>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
